@@ -1,0 +1,41 @@
+body {
+	background-color: pink;
+	font-family: Ariel Black;
+	font-size 16px;
+}
+
+h1 {
+	color: black;
+	text-align: center;
+	text-shadow: 100px;
+	outlined-text:
+	front-family: Britannic Bold;
+}
+
+h4 {
+	text-align: center;
+	front-family: Arial Black;S
+}
+
+body {
+	background-color: pink;
+}
+
+div {
+	display: flex;
+	background-color: white;
+	width: 1000px;
+	mardin: 0 auto;
+	padding: 20px;
+	border-radius: 15px;
+}
+button {
+	display: block;
+	margin: 20px auto;
+	padding: 10px;
+	border-radius: 20px;
+	color: white;
+	background-color: gray;
+	cursor: pointer;
+}
+	
